@@ -90,14 +90,15 @@ instead of an error.
 | [Knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 12k | 9 | A CLI flag that parsed to NaN, which switched the CI exit-code gate off in silence. A suppression tag that stopped applying to members. An unused tag on an enum or namespace member that was never reported. An excluded tag that had no effect on an entry re-export. Tags read under the wrong name when an entry renamed a re-export. Four plugins that missed a config file or a plugin name: Jest, Commitlint, simple-git-hooks and Capacitor. |
 | [LanceDB](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 12k | 3 | Rerankers and embeddings. A reranker that put each relevance score on a different row. Rerankers that ignored an explicit API key when an environment key was set. An embedding class that sent the first instance's API key from every later instance. |
 | [pypdf](https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 10k | 1 | PDF parsing, which sits under most ingestion pipelines. |
+| [SQLFluff](https://github.com/sqlfluff/sqlfluff/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 10k | 12 | SQL linting and templating. A line-length fix that moved a comment holding a template tag. Token text lost before a Jinja tag. A rule that crashed on an all-underscore identifier. An ignore file that did not apply below its own directory. Parser gaps in BigQuery, Postgres, Databricks and DuckDB. |
 
-The other 58 are spread across 25 smaller projects: sqlfluff, mlx-lm,
+The other 46 are spread across 24 smaller projects: mlx-lm,
 turboquant_plus, and a long run through Peter Steinberger's tool ecosystem.
 One is [google-research/tabfm](https://github.com/google-research/tabfm/pull/42), where
 prediction crashed on multi-device hosts. I found that during my own evaluation
 of the model, which is the short version of how most of these start.
 
-Another 43 pull requests are open. When I cannot fix something myself I file the
+Another 48 pull requests are open. When I cannot fix something myself I file the
 reproduction instead, which is where my 16 upstream issues come from.
 
 [See every external merged pull request](https://github.com/search?q=is%3Apr+author%3AdevYRPauli+is%3Amerged+-user%3AdevYRPauli+-user%3Avikumkbv+-user%3Aomonimus1+-user%3AC0D1NG+-user%3Aankit039+-user%3AJetBrains&type=pullrequests).
