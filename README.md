@@ -95,11 +95,13 @@ instead of an error.
 
 The other 48 are spread across 24 smaller projects: mlx-lm,
 turboquant_plus, and a long run through Peter Steinberger's tool ecosystem.
-One is [google-research/tabfm](https://github.com/google-research/tabfm/pull/42), where
-prediction crashed on multi-device hosts. I found that during my own evaluation
-of the model, which is the short version of how most of these start.
+Three are in [google-research/tabfm](https://github.com/google-research/tabfm/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged),
+Google's tabular foundation model: prediction that crashed on multi-device
+hosts, float targets that crashed on Apple Silicon, and a categorical encoder
+that ignored its own missing-value setting. I found the first one during my own
+evaluation of the model, which is the short version of how most of these start.
 
-Another 45 pull requests are open. When I cannot fix something myself I file the
+Another 48 pull requests are open. When I cannot fix something myself I file the
 reproduction instead, which is where my 16 upstream issues come from.
 
 [See every external merged pull request](https://github.com/search?q=is%3Apr+author%3AdevYRPauli+is%3Amerged+-user%3AdevYRPauli+-user%3Avikumkbv+-user%3Aomonimus1+-user%3AC0D1NG+-user%3Aankit039+-user%3AJetBrains&type=pullrequests).
