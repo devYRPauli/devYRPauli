@@ -71,7 +71,7 @@ promotions since. I am now the AI Agents Architect.
 
 ## Open source
 
-**167 merged pull requests across 42 external projects.** Almost none of them are
+**168 merged pull requests across 42 external projects.** Almost none of them are
 features. Most are the class of bug that returns a plausible wrong answer
 instead of an error.
 
@@ -84,9 +84,9 @@ instead of an error.
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 69k | 2 | Prompt compression and token counting. A compressed prompt that dropped the image attached to the current message. A token count that ignored the text of a message with an attachment. |
 | [LiteLLM](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 65k | 3 | Billing. People pay these numbers. |
 | [Agno](https://github.com/agno-agi/agno/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 43k | 7 | A reader that took the user id from the wrong field. Chunking that emitted a duplicate trailing chunk. A PPTX reader that skipped the text inside grouped shapes, and the same bug plus lost line breaks in the Google Drive reader. MongoDB session and memory searches that read user text as a regex. A YouTube tool that found no video ID in Shorts, live and mobile URLs. A calendar tool that failed on a one-day window and skipped the last day's events. |
+| [MLflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 30k | 1 | Server extension points. An entry point that lets a plugin supply the job store, so the job runner and job cleanup work on a backend the built-in store does not serve. |
 | [Crush](https://github.com/charmbracelet/crush/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 29k | 4 | Model cost tables. Cache-create and cache-hit prices read from each other's keys. An enricher that overwrote a capability the user had already set. A provider cache that ignored the data-directory override. Session and stats commands that opened an empty database when run from a project subdirectory. |
 | [MLX](https://github.com/ml-explore/mlx/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 29k | 4 | Undefined behavior in shape arithmetic. Wrong complex gradients. |
-| [MLflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 29k | 1 | Server extension points. An entry point that lets a plugin supply the job store, so the job runner and job cleanup work on a backend the built-in store does not serve. |
 | [CodexBar](https://github.com/steipete/CodexBar/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 23k | 11 | Pricing tables, quota display, reset-date rollover, cache-token accounting. |
 | [PEFT](https://github.com/huggingface/peft/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 22k | 1 | Adapter targeting. A fine-tuning method that wrapped no layers and raised no error, so the documented example trained 0 parameters. |
 | [txtai](https://github.com/neuml/txtai/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 13k | 5 | Embeddings and retrieval correctness. |
@@ -95,7 +95,7 @@ instead of an error.
 | [pypdf](https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 10k | 1 | PDF parsing, which sits under most ingestion pipelines. |
 | [SQLFluff](https://github.com/sqlfluff/sqlfluff/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged) | 10k | 14 | SQL linting and templating. A line-length check that skipped unrendered Jinja source. A line-length fix that moved a comment holding a template tag. Token text lost before a Jinja tag. A rule that crashed on an all-underscore identifier. An ignore file that did not apply below its own directory. Parser gaps in BigQuery, Postgres, Databricks and DuckDB. |
 
-The other 51 are spread across 25 smaller projects: mlx-lm,
+The other 52 are spread across 25 smaller projects: mlx-lm,
 turboquant_plus, and a long run through Peter Steinberger's tool ecosystem.
 Three are in [google-research/tabfm](https://github.com/google-research/tabfm/pulls?q=is%3Apr+author%3AdevYRPauli+is%3Amerged),
 Google's tabular foundation model: prediction that crashed on multi-device
@@ -103,7 +103,7 @@ hosts, float targets that crashed on Apple Silicon, and a categorical encoder
 that ignored its own missing-value setting. I found the first one during my own
 evaluation of the model, which is the short version of how most of these start.
 
-Another 42 pull requests are open. When I cannot fix something myself I file the
+Another 44 pull requests are open. When I cannot fix something myself I file the
 reproduction instead, which is where my 16 upstream issues come from.
 
 [See every external merged pull request](https://github.com/search?q=is%3Apr+author%3AdevYRPauli+is%3Amerged+-user%3AdevYRPauli+-user%3Avikumkbv+-user%3Aomonimus1+-user%3AC0D1NG+-user%3Aankit039+-user%3AJetBrains&type=pullrequests).
